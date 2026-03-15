@@ -1,8 +1,12 @@
+<sup>*Fork notes: Noting the original Fallout CE project hasn't been updated since 2024 as of writing this, I started this fork to implement some fixes, primarily to get the high res patch's widescreen HUD UI to work properly. Feel free to build on this with additional improvements.*</sup>
+
 # Fallout Community Edition
 
 Fallout Community Edition is a fully working re-implementation of Fallout, with the same original gameplay, engine bugfixes, and some quality of life improvements, that works (mostly) hassle-free on multiple platforms.
 
-There is also [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce).
+There is also Fallout 2 Community Edition [ [Original Project](https://github.com/alexbatalov/fallout2-ce) | [Active Updated Fork](https://github.com/fallout2-ce/fallout2-ce) ]
+
+<sup>*Note, I recommend the more recent fork of the Fallout 2 CE project also has the high res widescreen UI working as well as many other updates.*</sup>
 
 ## Installation
 
